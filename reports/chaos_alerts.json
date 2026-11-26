@@ -1,0 +1,67 @@
+{
+  "change_started_at": "2026-11-26T11:38:11.795043+00:00",
+  "settings": {
+    "MOCK_ERROR_RATE": "0.2",
+    "MOCK_SLOW_RATE": "0.3"
+  },
+  "baseline": [],
+  "poll_interval_seconds": 2,
+  "first_observed": {
+    "AgentHighErrorRate": {
+      "pending": {
+        "observed_at": "2026-11-26T11:38:38.332703+00:00",
+        "elapsed_s": 26.5,
+        "value": "6.47685568745505e-02",
+        "activeAt": "2026-11-26T11:38:37.401817116Z"
+      },
+      "firing": {
+        "observed_at": "2026-11-26T11:39:38.880213+00:00",
+        "elapsed_s": 87.1,
+        "value": "2.2300469483568075e-01",
+        "activeAt": "2026-11-26T11:38:37.401817116Z"
+      }
+    },
+    "AgentHighLatencyP95": {
+      "pending": {
+        "observed_at": "2026-11-26T11:38:38.332703+00:00",
+        "elapsed_s": 26.5,
+        "value": "1.6615404606067952e+00",
+        "activeAt": "2026-11-26T11:38:37.401817116Z"
+      },
+      "firing": {
+        "observed_at": "2026-11-26T11:40:39.395588+00:00",
+        "elapsed_s": 147.6,
+        "value": "1.899635922330097e+00",
+        "activeAt": "2026-11-26T11:38:37.401817116Z"
+      }
+    }
+  },
+  "simultaneous": [
+    {
+      "labels": {
+        "alertname": "AgentHighErrorRate",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Error rate hiện tại: 22.25% (SLO: < 5%)",
+        "summary": "Error rate /ask vượt 5%"
+      },
+      "state": "firing",
+      "activeAt": "2026-11-26T11:38:37.401817116Z",
+      "value": "2.2249093107617895e-01"
+    },
+    {
+      "labels": {
+        "alertname": "AgentHighLatencyP95",
+        "severity": "warning"
+      },
+      "annotations": {
+        "description": "p95 hiện tại: 1.9s (SLO: < 1s)",
+        "summary": "p95 latency /ask vượt 1 giây"
+      },
+      "state": "firing",
+      "activeAt": "2026-11-26T11:38:37.401817116Z",
+      "value": "1.899635922330097e+00"
+    }
+  ]
+}

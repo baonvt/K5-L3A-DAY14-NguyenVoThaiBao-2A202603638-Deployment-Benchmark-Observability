@@ -10,6 +10,13 @@
 > **Đọc theo thứ tự:** README → [RULES](RULES.md) → [CHECKPOINTS](CHECKPOINTS.md) → [SUBMISSION](SUBMISSION.md) → [RUBRIC](RUBRIC.md)  
 > **Bài nộp:** repo `K5-<L3A|L3B>-DAY14-HoVaTen-MSSV-Deployment-Benchmark-Observability`, nộp **link repo** trên LMS (chi tiết: [SUBMISSION.md](SUBMISSION.md)).
 
+## Bài nộp K5
+
+- [Mission Answers](MISSION_ANSWERS.md) — Part 1–6, checklist chấm tự động và nhật ký AI.
+- [Triển khai](DEPLOYMENT.md) — URL Render, các phép thử public và cấu hình dịch vụ.
+- [Benchmark & Observability](BENCHMARK_REPORT.md) — số đo, eval, tracing và thí nghiệm cảnh báo.
+- [Chạy agent Part 6](06-lab-complete/README.md) · [Mở API trên Render](https://k5-day14-baonvt-agent.onrender.com/docs)
+
 ### ⚠️ Lưu ý khi làm bài (K5)
 
 Lớp K5 làm khác `CODE_LAB.md` và `DAY14_DELIVERY_CHECKLIST.md` ở vài chỗ dưới đây. Đọc trước khi bắt đầu:

@@ -1,0 +1,44 @@
+{
+  "base_url": "https://k5-day14-baonvt-agent.onrender.com",
+  "checked_at": "2026-11-26T11:42:21.329518+00:00",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "api_key": false,
+      "status": 200,
+      "body": {
+        "status": "ok"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/ready",
+      "api_key": false,
+      "status": 200,
+      "body": {
+        "ready": true
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/ask",
+      "api_key": false,
+      "status": 401,
+      "body": {
+        "detail": "Invalid or missing API key"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/ask",
+      "api_key": true,
+      "status": 200,
+      "body": {
+        "question": "Docker là gì?",
+        "answer": "Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!",
+        "cost_usd": 1.2e-05
+      }
+    }
+  ]
+}

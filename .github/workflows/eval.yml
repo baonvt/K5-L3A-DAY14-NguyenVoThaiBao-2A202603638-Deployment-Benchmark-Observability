@@ -1,0 +1,30 @@
+name: Agent quality gate
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 06-lab-complete/benchmark-observability/develop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - name: Check accuracy and regressions on the golden dataset
+        env:
+          AGENT_VERSION: v2
+          MOCK_ERROR_RATE: "0"
+        run: |
+          python app.py > "$RUNNER_TEMP/day14-eval-agent.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          curl --fail --silent --show-error --retry 20 --retry-connrefused --retry-delay 1 http://127.0.0.1:8000/health
+          python eval/run_eval.py --url http://127.0.0.1:8000 --min-accuracy 0.85 --baseline ../../../reports/eval_v2_fixed.json

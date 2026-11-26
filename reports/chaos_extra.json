@@ -1,0 +1,47 @@
+{
+  "large": {
+    "changed_at": "2026-11-26T11:42:58.190683+00:00",
+    "first_observed_at": "2026-11-26T11:45:18.865160+00:00",
+    "elapsed_s": 140.7,
+    "alert": {
+      "labels": {
+        "alertname": "LLMCostBurnRateHigh",
+        "severity": "warning"
+      },
+      "annotations": {
+        "description": "Tốc độ chi tiêu hiện tại: $15.38/giờ",
+        "summary": "Chi phí LLM đang vượt $2/giờ"
+      },
+      "state": "firing",
+      "activeAt": "2026-11-26T11:43:17.571501534Z",
+      "value": "1.5379017113145032e+01"
+    }
+  },
+  "v1": {
+    "changed_at": "2026-11-26T11:45:18.867933+00:00",
+    "observed_at": "2026-11-26T11:50:15.224019+00:00",
+    "elapsed_s": 296.4,
+    "quality_exit": 1,
+    "alerts_at_observation": []
+  },
+  "pause": {
+    "changed_at": "2026-11-26T11:50:28.195939+00:00",
+    "first_observed_at": "2026-11-26T11:51:08.707719+00:00",
+    "elapsed_s": 40.5,
+    "alert": {
+      "labels": {
+        "alertname": "AgentInstanceDown",
+        "instance": "172.20.0.7:8000",
+        "job": "agent",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Prometheus không gọi được /metrics của 172.20.0.7:8000 trong 30s",
+        "summary": "Instance agent 172.20.0.7:8000 không scrape được"
+      },
+      "state": "firing",
+      "activeAt": "2026-11-26T11:50:37.401817116Z",
+      "value": "0e+00"
+    }
+  }
+}
